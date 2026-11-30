@@ -100,7 +100,7 @@
     "remaining_fraction": 1.0
   },
   "SBIN.NS": {
-    "state": "FLAT",
+    "state": "ARMED",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
@@ -800,9 +800,9 @@
     "remaining_fraction": 1.0
   },
   "ACUTAAS.NS": {
-    "state": "PENDING_ENTRY",
-    "entry_price": null,
-    "entry_date": null,
+    "state": "LONG",
+    "entry_price": 4100.0,
+    "entry_date": "2026-11-27",
     "stop_price": 3705.462810407366,
     "partial_taken": false,
     "partial_exit_price": null,
