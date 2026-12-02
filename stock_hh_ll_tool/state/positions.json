@@ -1,6 +1,6 @@
 {
   "RELIANCE.NS": {
-    "state": "FLAT",
+    "state": "ARMED",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
@@ -180,7 +180,7 @@
     "remaining_fraction": 1.0
   },
   "ULTRACEMCO.NS": {
-    "state": "FLAT",
+    "state": "ARMED",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
@@ -210,7 +210,7 @@
     "remaining_fraction": 1.0
   },
   "BAJAJFINSV.NS": {
-    "state": "FLAT",
+    "state": "ARMED",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
@@ -300,10 +300,10 @@
     "remaining_fraction": 1.0
   },
   "ADANIPORTS.NS": {
-    "state": "LONG",
-    "entry_price": 1871.0,
-    "entry_date": "2026-10-30",
-    "stop_price": 1682.9093104771205,
+    "state": "FLAT",
+    "entry_price": null,
+    "entry_date": null,
+    "stop_price": null,
     "partial_taken": false,
     "partial_exit_price": null,
     "partial_exit_date": null,
@@ -860,7 +860,7 @@
     "remaining_fraction": 1.0
   },
   "SJS.NS": {
-    "state": "FLAT",
+    "state": "ARMED",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
