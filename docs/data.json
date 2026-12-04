@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T12:31:02Z",
+  "generated_at": "2026-12-04T18:57:47Z",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
@@ -1057,8 +1057,8 @@
     },
     {
       "symbol": "TEAMTECH-SM.NS",
-      "date": "2026-12-03",
-      "close": 165.0,
+      "date": "2026-12-04",
+      "close": 174.5,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1147,8 +1147,8 @@
     },
     {
       "symbol": "SYSTANGO-SM.NS",
-      "date": "2026-12-03",
-      "close": 181.5,
+      "date": "2026-12-04",
+      "close": 179.39999389648438,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1327,8 +1327,8 @@
     },
     {
       "symbol": "UNIHEALTH-SM.NS",
-      "date": "2026-12-03",
-      "close": 500.3500061035156,
+      "date": "2026-12-04",
+      "close": 502.04998779296875,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1432,13 +1432,7 @@
     }
   ],
   "flagged_count": 0,
-  "entry_exit_events": [
-    {
-      "symbol": "TECHM.NS",
-      "type": "armed",
-      "message": "\ud83d\udd0e TECHM.NS: retracement started \u2014 watching for a reversal back in trend to enter."
-    }
-  ],
+  "entry_exit_events": [],
   "positions": {
     "RELIANCE.NS": {
       "state": "ARMED",
