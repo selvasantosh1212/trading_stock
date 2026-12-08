@@ -190,10 +190,10 @@
     "remaining_fraction": 1.0
   },
   "WIPRO.NS": {
-    "state": "ARMED",
+    "state": "PENDING_ENTRY",
     "entry_price": null,
     "entry_date": null,
-    "stop_price": null,
+    "stop_price": 189.35056544712612,
     "partial_taken": false,
     "partial_exit_price": null,
     "partial_exit_date": null,
@@ -240,10 +240,10 @@
     "remaining_fraction": 1.0
   },
   "TECHM.NS": {
-    "state": "ARMED",
+    "state": "PENDING_ENTRY",
     "entry_price": null,
     "entry_date": null,
-    "stop_price": null,
+    "stop_price": 883.4657143729073,
     "partial_taken": false,
     "partial_exit_price": null,
     "partial_exit_date": null,
