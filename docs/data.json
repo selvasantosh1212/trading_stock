@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-15T07:33:36Z",
+  "generated_at": "2026-12-16T04:43:57Z",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
-      "date": "2026-12-15",
-      "close": 1274.9000244140625,
+      "date": "2026-12-16",
+      "close": 1258.699951171875,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -12,29 +12,104 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.14801156705879667,
+      "gap_pct": -0.1966955153422502,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "TCS.NS",
-      "date": "2026-12-15",
-      "close": 2669.0,
+      "date": "2026-12-16",
+      "close": 2592.89990234375,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.8605851979345954,
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.7604562737642585,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "HDFCBANK.NS",
-      "date": "2026-12-15",
-      "close": 878.9500122070312,
+      "date": "2026-12-16",
+      "close": 872.9000244140625,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.5605152534477498,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "ICICIBANK.NS",
+      "date": "2026-12-16",
+      "close": 1642.5999755859375,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.7736146575149925,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "INFY.NS",
+      "date": "2026-12-16",
+      "close": 1129.5999755859375,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.738766065312285,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "BHARTIARTL.NS",
+      "date": "2026-12-16",
+      "close": 2008.9000244140625,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.8212930925667682,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "ITC.NS",
+      "date": "2026-12-16",
+      "close": 299.3999938964844,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.7021083452565471,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "LT.NS",
+      "date": "2026-12-16",
+      "close": 4310.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -42,14 +117,114 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.34285714285714286,
+      "gap_pct": 0.11499418783736212,
       "next_target": null,
       "intraday_bias": null
     },
     {
-      "symbol": "ICICIBANK.NS",
-      "date": "2026-12-15",
-      "close": 1668.5,
+      "symbol": "KOTAKBANK.NS",
+      "date": "2026-12-16",
+      "close": 519.0999755859375,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": false,
+      "gap_pct": 0.01936760627146266,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "AXISBANK.NS",
+      "date": "2026-12-16",
+      "close": 1449.9000244140625,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.8411439798543504,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "SBIN.NS",
+      "date": "2026-12-16",
+      "close": 1096.300048828125,
+      "hh_broken_today": false,
+      "ll_broken_today": true,
+      "structure_event": "CHoCH",
+      "structure_event_direction": "bearish",
+      "daily_trend": "bearish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.6610705960932921,
+      "next_target": {
+        "next_target": 1011.4000244140625,
+        "next_target_pct": -7.744232475845935,
+        "note": null
+      },
+      "intraday_bias": {
+        "per_timeframe_trend": {
+          "4h": "bearish",
+          "1h": "bearish"
+        },
+        "bias_timeframes_agree": true
+      }
+    },
+    {
+      "symbol": "HINDUNILVR.NS",
+      "date": "2026-12-16",
+      "close": 2182.5,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.5688028598050459,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "BAJFINANCE.NS",
+      "date": "2026-12-16",
+      "close": 1084.199951171875,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -1.5858631626642499,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "ASIANPAINT.NS",
+      "date": "2026-12-16",
+      "close": 2619.10009765625,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.6391010438690629,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "MARUTI.NS",
+      "date": "2026-12-16",
+      "close": 13645.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -62,204 +237,39 @@
       "intraday_bias": null
     },
     {
-      "symbol": "INFY.NS",
-      "date": "2026-12-15",
-      "close": 1182.4000244140625,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": -0.39521959004821017,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "BHARTIARTL.NS",
-      "date": "2026-12-15",
-      "close": 2017.300048828125,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": -0.054346619858572136,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "ITC.NS",
-      "date": "2026-12-15",
-      "close": 298.0,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.46573315637334634,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "LT.NS",
-      "date": "2026-12-15",
-      "close": 4223.7001953125,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.8837241610286194,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "KOTAKBANK.NS",
-      "date": "2026-12-15",
-      "close": 513.5499877929688,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.4976982129458551,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "AXISBANK.NS",
-      "date": "2026-12-15",
-      "close": 1466.699951171875,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": -0.19823804536636408,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "SBIN.NS",
-      "date": "2026-12-15",
-      "close": 1124.4000244140625,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": -0.27503998341637237,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "HINDUNILVR.NS",
-      "date": "2026-12-15",
-      "close": 2178.10009765625,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.6957136045482923,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "BAJFINANCE.NS",
-      "date": "2026-12-15",
-      "close": 1093.9000244140625,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.5890348889895787,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "ASIANPAINT.NS",
-      "date": "2026-12-15",
-      "close": 2618.0,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.7031988709406235,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "MARUTI.NS",
-      "date": "2026-12-15",
-      "close": 13719.0,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.3222262907359942,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
       "symbol": "HCLTECH.NS",
-      "date": "2026-12-15",
-      "close": 1535.300048828125,
+      "date": "2026-12-16",
+      "close": 1476.9000244140625,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 1.3740975946129192,
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -1.1643150352964287,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "SUNPHARMA.NS",
-      "date": "2026-12-15",
-      "close": 2008.9000244140625,
+      "date": "2026-12-16",
+      "close": 2034.0999755859375,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.7031642390758412,
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.8616457356457567,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "TITAN.NS",
-      "date": "2026-12-15",
-      "close": 4785.7001953125,
+      "date": "2026-12-16",
+      "close": 4779.89990234375,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -267,44 +277,44 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.45709560921611875,
+      "gap_pct": 0.11495454070435782,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "ULTRACEMCO.NS",
-      "date": "2026-12-15",
-      "close": 12279.0,
+      "date": "2026-12-16",
+      "close": 12141.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 1.540983606557377,
+      "gap_pct": 0.30545694708164783,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "WIPRO.NS",
-      "date": "2026-12-15",
-      "close": 196.8800048828125,
+      "date": "2026-12-16",
+      "close": 191.61000061035156,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
       "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.2548420019251583,
+      "gapped_down_today": true,
+      "gap_pct": -0.6128031445724474,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "NESTLEIND.NS",
-      "date": "2026-12-15",
-      "close": 1292.800048828125,
+      "date": "2026-12-16",
+      "close": 1297.800048828125,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -312,29 +322,29 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.10095898714152213,
+      "gap_pct": -0.1009903502535,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "BAJAJFINSV.NS",
-      "date": "2026-12-15",
-      "close": 1883.4000244140625,
+      "date": "2026-12-16",
+      "close": 1887.5999755859375,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.6240375802770943,
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.6843906291129245,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "POWERGRID.NS",
-      "date": "2026-12-15",
-      "close": 264.6000061035156,
+      "date": "2026-12-16",
+      "close": 263.6499938964844,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -342,14 +352,14 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.1304775781978099,
+      "gap_pct": -0.47438330170777987,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "NTPC.NS",
-      "date": "2026-12-15",
-      "close": 319.45001220703125,
+      "date": "2026-12-16",
+      "close": 318.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -357,14 +367,14 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.45454928120101884,
+      "gap_pct": -0.1567398119122257,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "TECHM.NS",
-      "date": "2026-12-15",
-      "close": 970.7000122070312,
+      "date": "2026-12-16",
+      "close": 941.5999755859375,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -372,59 +382,59 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.4741833508956797,
+      "gap_pct": -0.3286861229354501,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "TMPV.NS",
-      "date": "2026-12-15",
-      "close": 262.6499938964844,
+      "date": "2026-12-16",
+      "close": 258.8999938964844,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bearish",
       "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.45662567076548266,
+      "gapped_down_today": true,
+      "gap_pct": -0.5351658500842675,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "TATASTEEL.NS",
-      "date": "2026-12-15",
-      "close": 161.1699981689453,
+      "date": "2026-12-16",
+      "close": 162.50999450683594,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bearish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.6211180124223602,
+      "gap_pct": -0.06250381469726562,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "INDUSINDBK.NS",
-      "date": "2026-12-15",
-      "close": 973.75,
+      "date": "2026-12-16",
+      "close": 963.9000244140625,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 2.4365221851756864,
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -1.3184584178498986,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "JSWSTEEL.NS",
-      "date": "2026-12-15",
-      "close": 1314.5,
+      "date": "2026-12-16",
+      "close": 1324.300048828125,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -432,54 +442,44 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.290257330419509,
+      "gap_pct": -0.2687140115163148,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "ADANIENT.NS",
-      "date": "2026-12-15",
-      "close": 2467.0,
+      "date": "2026-12-16",
+      "close": 2437.699951171875,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bearish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.5898076364318502,
+      "gap_pct": -0.028631373414127,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "ADANIPORTS.NS",
-      "date": "2026-12-15",
-      "close": 1840.0,
+      "date": "2026-12-16",
+      "close": 1827.0,
       "hh_broken_today": false,
-      "ll_broken_today": true,
-      "structure_event": "BOS",
-      "structure_event_direction": "bearish",
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
       "daily_trend": "bearish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.8590604026845636,
-      "next_target": {
-        "next_target": 1770.5,
-        "next_target_pct": -3.7771739130434745,
-        "note": null
-      },
-      "intraday_bias": {
-        "per_timeframe_trend": {
-          "4h": "bearish",
-          "1h": "bearish"
-        },
-        "bias_timeframes_agree": true
-      }
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.5386595724769474,
+      "next_target": null,
+      "intraday_bias": null
     },
     {
       "symbol": "GRASIM.NS",
-      "date": "2026-12-15",
-      "close": 3164.0,
+      "date": "2026-12-16",
+      "close": 3154.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -487,14 +487,14 @@
       "daily_trend": "bullish",
       "gapped_up_today": true,
       "gapped_down_today": false,
-      "gap_pct": 0.7973405252498592,
+      "gap_pct": 0.8037432655914546,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "COALINDIA.NS",
-      "date": "2026-12-15",
-      "close": 388.1499938964844,
+      "date": "2026-12-16",
+      "close": 385.75,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -502,29 +502,29 @@
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.3223726627981947,
+      "gap_pct": -0.10391593749251825,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "CIPLA.NS",
-      "date": "2026-12-15",
-      "close": 1518.5999755859375,
+      "date": "2026-12-16",
+      "close": 1526.199951171875,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.768974185345542,
+      "gap_pct": 0.06565988181221273,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "DRREDDY.NS",
-      "date": "2026-12-15",
-      "close": 1373.5999755859375,
+      "date": "2026-12-16",
+      "close": 1372.300048828125,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -532,39 +532,29 @@
       "daily_trend": "bullish",
       "gapped_up_today": true,
       "gapped_down_today": false,
-      "gap_pct": 1.2355535707305423,
+      "gap_pct": 0.7722552655162745,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "EICHERMOT.NS",
-      "date": "2026-12-15",
-      "close": 8467.0,
-      "hh_broken_today": true,
+      "date": "2026-12-16",
+      "close": 8440.5,
+      "hh_broken_today": false,
       "ll_broken_today": false,
-      "structure_event": "BOS",
-      "structure_event_direction": "bullish",
+      "structure_event": null,
+      "structure_event_direction": null,
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": -0.33621517771373677,
-      "next_target": {
-        "next_target": null,
-        "next_target_pct": null,
-        "note": "no older unbroken level found (possible blue-sky breakout)"
-      },
-      "intraday_bias": {
-        "per_timeframe_trend": {
-          "4h": "bullish",
-          "1h": "bullish"
-        },
-        "bias_timeframes_agree": true
-      }
+      "gap_pct": 0.13002364066193853,
+      "next_target": null,
+      "intraday_bias": null
     },
     {
       "symbol": "BRITANNIA.NS",
-      "date": "2026-12-15",
-      "close": 4915.0,
+      "date": "2026-12-16",
+      "close": 4880.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -572,14 +562,14 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": true,
-      "gap_pct": -0.7864488808227466,
+      "gap_pct": -0.6757880289148632,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "HEROMOTOCO.NS",
-      "date": "2026-12-15",
-      "close": 5345.5,
+      "date": "2026-12-16",
+      "close": 5292.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -587,54 +577,14 @@
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.33285782215882076,
+      "gap_pct": -0.2148729446935725,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "DIVISLAB.NS",
-      "date": "2026-12-15",
-      "close": 12838.0,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 1.8001729423787436,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "APOLLOHOSP.NS",
-      "date": "2026-12-15",
-      "close": 9535.0,
-      "hh_broken_today": true,
-      "ll_broken_today": false,
-      "structure_event": "BOS",
-      "structure_event_direction": "bullish",
-      "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 1.3728632478632479,
-      "next_target": {
-        "next_target": null,
-        "next_target_pct": null,
-        "note": "no older unbroken level found (possible blue-sky breakout)"
-      },
-      "intraday_bias": {
-        "per_timeframe_trend": {
-          "4h": "bullish",
-          "1h": "bullish"
-        },
-        "bias_timeframes_agree": true
-      }
-    },
-    {
-      "symbol": "HINDALCO.NS",
-      "date": "2026-12-15",
-      "close": 925.7999877929688,
+      "date": "2026-12-16",
+      "close": 12943.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -642,14 +592,44 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": true,
-      "gap_pct": -0.5244983840237989,
+      "gap_pct": -0.6501547987616099,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "APOLLOHOSP.NS",
+      "date": "2026-12-16",
+      "close": 9603.5,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.6213125881063019,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "HINDALCO.NS",
+      "date": "2026-12-16",
+      "close": 929.0,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": false,
+      "gap_pct": 0.005410226993703329,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "SBILIFE.NS",
-      "date": "2026-12-15",
-      "close": 1805.0,
+      "date": "2026-12-16",
+      "close": 1804.800048828125,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -657,54 +637,44 @@
       "daily_trend": "bullish",
       "gapped_up_today": true,
       "gapped_down_today": false,
-      "gap_pct": 1.3246899661781286,
+      "gap_pct": 1.8038331454340473,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "HDFCLIFE.NS",
-      "date": "2026-12-15",
-      "close": 612.5999755859375,
-      "hh_broken_today": true,
+      "date": "2026-12-16",
+      "close": 605.7000122070312,
+      "hh_broken_today": false,
       "ll_broken_today": false,
-      "structure_event": "BOS",
-      "structure_event_direction": "bullish",
+      "structure_event": null,
+      "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 1.0129484327941827,
-      "next_target": {
-        "next_target": 612.7000122070312,
-        "next_target_pct": 0.016329844120233084,
-        "note": null
-      },
-      "intraday_bias": {
-        "per_timeframe_trend": {
-          "4h": "bullish",
-          "1h": "bullish"
-        },
-        "bias_timeframes_agree": true
-      }
+      "gap_pct": -0.3938886307218707,
+      "next_target": null,
+      "intraday_bias": null
     },
     {
       "symbol": "BAJAJ-AUTO.NS",
-      "date": "2026-12-15",
-      "close": 10839.0,
+      "date": "2026-12-16",
+      "close": 10552.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bearish",
       "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.1598796200507853,
+      "gapped_down_today": true,
+      "gap_pct": -1.1379667074202953,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "SHRIRAMFIN.NS",
-      "date": "2026-12-15",
-      "close": 895.0,
+      "date": "2026-12-16",
+      "close": 893.5999755859375,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -712,7 +682,7 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": -0.11135857461024498,
+      "gap_pct": 0.005572775135869565,
       "next_target": null,
       "intraday_bias": null
     },
@@ -722,23 +692,23 @@
     },
     {
       "symbol": "TRENT.NS",
-      "date": "2026-12-15",
-      "close": 3165.89990234375,
+      "date": "2026-12-16",
+      "close": 3133.89990234375,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.8217446270543615,
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.8769694133896986,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "BEL.NS",
-      "date": "2026-12-15",
-      "close": 422.95001220703125,
+      "date": "2026-12-16",
+      "close": 425.8500061035156,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -746,14 +716,14 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.14137750050533054,
+      "gap_pct": -0.4684937991554445,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "M&M.NS",
-      "date": "2026-12-15",
-      "close": 3507.0,
+      "date": "2026-12-16",
+      "close": 3502.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -761,14 +731,14 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": -0.425531914893617,
+      "gap_pct": -0.31789144320774954,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "ONGC.NS",
-      "date": "2026-12-15",
-      "close": 218.75999450683594,
+      "date": "2026-12-16",
+      "close": 217.86000061035156,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -776,69 +746,59 @@
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": -0.11363636363636363,
+      "gap_pct": 0.08715708321387615,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "TATACONSUM.NS",
-      "date": "2026-12-15",
-      "close": 1145.0999755859375,
+      "date": "2026-12-16",
+      "close": 1147.800048828125,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 1.014072500949489,
+      "gap_pct": 0.24477023324190422,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "TMCV.NS",
-      "date": "2026-12-15",
-      "close": 410.1499938964844,
+      "date": "2026-12-16",
+      "close": 409.20001220703125,
       "hh_broken_today": false,
-      "ll_broken_today": true,
-      "structure_event": "BOS",
-      "structure_event_direction": "bearish",
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
       "daily_trend": "bearish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.9927375553306599,
-      "next_target": {
-        "next_target": 404.1000061035156,
-        "next_target_pct": -1.4750671420211359,
-        "note": null
-      },
-      "intraday_bias": {
-        "per_timeframe_trend": {
-          "4h": "bearish",
-          "1h": "bearish"
-        },
-        "bias_timeframes_agree": true
-      }
+      "gap_pct": -0.3168383698867436,
+      "next_target": null,
+      "intraday_bias": null
     },
     {
       "symbol": "TIPSMUSIC.NS",
-      "date": "2026-12-15",
-      "close": 796.5999755859375,
+      "date": "2026-12-16",
+      "close": 759.7999877929688,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 1.144192130134251,
+      "gap_pct": -0.06411078142684366,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "ICICIAMC.NS",
-      "date": "2026-12-15",
-      "close": 2911.800048828125,
+      "date": "2026-12-16",
+      "close": 2872.5,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -846,14 +806,14 @@
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.3191834775020183,
+      "gap_pct": 0.11114800874869747,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "GILLETTE.NS",
-      "date": "2026-12-15",
-      "close": 7508.5,
+      "date": "2026-12-16",
+      "close": 7516.5,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -861,14 +821,44 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": -0.19901817699349875,
+      "gap_pct": 0.4663557628247834,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "MCX.NS",
-      "date": "2026-12-15",
-      "close": 4012.199951171875,
+      "date": "2026-12-16",
+      "close": 3977.39990234375,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.7065354529396921,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "JSLL.NS",
+      "date": "2026-12-16",
+      "close": 304.79998779296875,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": true,
+      "gapped_down_today": false,
+      "gap_pct": 1.311850418261086,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "WEBELSOLAR.NS",
+      "date": "2026-12-16",
+      "close": 69.5999984741211,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -876,14 +866,104 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.0726920281075842,
+      "gap_pct": -0.19846808595322926,
       "next_target": null,
       "intraday_bias": null
     },
     {
-      "symbol": "JSLL.NS",
-      "date": "2026-12-15",
-      "close": 304.95001220703125,
+      "symbol": "HBLENGINE.NS",
+      "date": "2026-12-16",
+      "close": 741.7000122070312,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -1.5339288659366432,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "BSE.NS",
+      "date": "2026-12-16",
+      "close": 4064.0,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": false,
+      "gap_pct": -0.41871921182266003,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "ANANDRATHI.NS",
+      "date": "2026-12-16",
+      "close": 2404.699951171875,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -1.8606517353995902,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "SBIFUNDS.NS",
+      "date": "2026-12-16",
+      "close": 532.5999755859375,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": false,
+      "gapped_down_today": false,
+      "gap_pct": -0.018931185487478026,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "CRIZAC.NS",
+      "date": "2026-12-16",
+      "close": 143.47999572753906,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": false,
+      "gapped_down_today": false,
+      "gap_pct": 0.21140040908622185,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "FRONTSP.NS",
+      "date": "2026-12-16",
+      "close": 1446.199951171875,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -1.4703878009537656,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "SIGMA.NS",
+      "date": "2026-12-16",
+      "close": 40.349998474121094,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -891,64 +971,64 @@
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": true,
-      "gap_pct": -2.8598855593302845,
+      "gap_pct": -0.9120013178899995,
       "next_target": null,
       "intraday_bias": null
     },
     {
-      "symbol": "WEBELSOLAR.NS",
-      "date": "2026-12-15",
-      "close": 69.73999786376953,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 1.899097557034367,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "HBLENGINE.NS",
-      "date": "2026-12-15",
-      "close": 735.5499877929688,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.590369580857252,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "BSE.NS",
-      "date": "2026-12-15",
-      "close": 4071.300048828125,
+      "symbol": "CPEDU.NS",
+      "date": "2026-12-16",
+      "close": 175.11000061035156,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
       "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.2670551104637048,
+      "gapped_down_today": true,
+      "gap_pct": -2.2703225454454765,
       "next_target": null,
       "intraday_bias": null
     },
     {
-      "symbol": "ANANDRATHI.NS",
-      "date": "2026-12-15",
-      "close": 2426.60009765625,
+      "symbol": "EMMVEE.NS",
+      "date": "2026-12-16",
+      "close": 246.1999969482422,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -2.0242914979757085,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "NAM-INDIA.NS",
+      "date": "2026-12-16",
+      "close": 1023.5499877929688,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.55322860483207,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "HINDCOPPER.NS",
+      "date": "2026-12-16",
+      "close": 380.6000061035156,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": false,
       "gap_pct": 0.0,
@@ -956,144 +1036,24 @@
       "intraday_bias": null
     },
     {
-      "symbol": "SBIFUNDS.NS",
-      "date": "2026-12-15",
-      "close": 528.2999877929688,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.4544640267024487,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "CRIZAC.NS",
-      "date": "2026-12-15",
-      "close": 147.39999389648438,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -4.078303425774878,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "FRONTSP.NS",
-      "date": "2026-12-15",
-      "close": 1430.0999755859375,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -1.810297159144377,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "SIGMA.NS",
-      "date": "2026-12-15",
-      "close": 40.380001068115234,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 1.0294166458245193,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "CPEDU.NS",
-      "date": "2026-12-15",
-      "close": 180.0,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -1.1173184357541899,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "EMMVEE.NS",
-      "date": "2026-12-15",
-      "close": 246.8000030517578,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.5465611755123988,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "NAM-INDIA.NS",
-      "date": "2026-12-15",
-      "close": 1039.8499755859375,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": -0.19788689055427422,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "HINDCOPPER.NS",
-      "date": "2026-12-15",
-      "close": 387.3500061035156,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -0.7633587786259541,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
       "symbol": "TRAVELFOOD.NS",
-      "date": "2026-12-15",
-      "close": 1113.0,
+      "date": "2026-12-16",
+      "close": 1110.800048828125,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bearish",
       "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -1.4300911497087576,
+      "gapped_down_today": false,
+      "gap_pct": -0.09864367411177727,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "CALSOFT.NS",
-      "date": "2026-12-15",
-      "close": 22.81999969482422,
+      "date": "2026-12-16",
+      "close": 22.389999389648438,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1101,14 +1061,14 @@
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": true,
-      "gap_pct": -3.0607946774017734,
+      "gap_pct": -2.8559057982736635,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "TEAMTECH-SM.NS",
-      "date": "2026-12-15",
-      "close": 189.0,
+      "date": "2026-12-16",
+      "close": 184.25,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1122,23 +1082,23 @@
     },
     {
       "symbol": "NATIONALUM.NS",
-      "date": "2026-12-15",
-      "close": 298.6000061035156,
+      "date": "2026-12-16",
+      "close": 299.04998779296875,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bearish",
       "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -0.7724560177896725,
+      "gapped_down_today": false,
+      "gap_pct": -0.08396305625524769,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "MANORAMA.NS",
-      "date": "2026-12-15",
-      "close": 1786.5999755859375,
+      "date": "2026-12-16",
+      "close": 1762.9000244140625,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1146,14 +1106,14 @@
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": true,
-      "gap_pct": -0.5579788808443077,
+      "gap_pct": -0.5523886417154055,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "THYROCARE.NS",
-      "date": "2026-12-15",
-      "close": 504.79998779296875,
+      "date": "2026-12-16",
+      "close": 507.1000061035156,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1161,29 +1121,14 @@
       "daily_trend": "bullish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": -0.01987797700305497,
+      "gap_pct": 0.0795058421052919,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "AJANTPHARM.NS",
-      "date": "2026-12-15",
-      "close": 3366.10009765625,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 1.2008091104083316,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "FOSECOIND.NS",
-      "date": "2026-12-15",
-      "close": 6025.0,
+      "date": "2026-12-16",
+      "close": 3295.199951171875,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1191,14 +1136,29 @@
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.06670557825398149,
+      "gap_pct": 0.21271152113532746,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "FOSECOIND.NS",
+      "date": "2026-12-16",
+      "close": 6022.0,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": true,
+      "gapped_down_today": false,
+      "gap_pct": 0.7332722273143905,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "SYSTANGO-SM.NS",
       "date": "2026-12-15",
-      "close": 174.0,
+      "close": 174.10000610351562,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1212,19 +1172,64 @@
     },
     {
       "symbol": "GODFRYPHLP.NS",
-      "date": "2026-12-15",
-      "close": 1698.0,
+      "date": "2026-12-16",
+      "close": 1684.199951171875,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.5426249311889965,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "TAALTECH.NS",
+      "date": "2026-12-16",
+      "close": 856.0499877929688,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": false,
+      "gapped_down_today": false,
+      "gap_pct": -0.2981159161438357,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "ACUTAAS.NS",
+      "date": "2026-12-16",
+      "close": 4207.39990234375,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": false,
+      "gapped_down_today": false,
+      "gap_pct": -0.47020537017280795,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "ALGOQUANT.NS",
+      "date": "2026-12-16",
+      "close": 72.1500015258789,
       "hh_broken_today": false,
       "ll_broken_today": true,
       "structure_event": "CHoCH",
       "structure_event_direction": "bearish",
       "daily_trend": "bearish",
       "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -1.2984014651804001,
+      "gapped_down_today": false,
+      "gap_pct": -0.19379761044906021,
       "next_target": {
-        "next_target": 1650.800048828125,
-        "next_target_pct": -2.77973799598793,
+        "next_target": 64.79000091552734,
+        "next_target_pct": -10.20097083118101,
         "note": null
       },
       "intraday_bias": {
@@ -1236,144 +1241,69 @@
       }
     },
     {
-      "symbol": "TAALTECH.NS",
-      "date": "2026-12-15",
-      "close": 870.0,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -1.686777973099669,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "ACUTAAS.NS",
-      "date": "2026-12-15",
-      "close": 4195.39990234375,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.4670714619336758,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "ALGOQUANT.NS",
-      "date": "2026-12-15",
-      "close": 72.5,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -1.7750747070695123,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
       "symbol": "PIDILITIND.NS",
-      "date": "2026-12-15",
-      "close": 1631.800048828125,
+      "date": "2026-12-16",
+      "close": 1636.0999755859375,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 0.7326007326007326,
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -0.5289688958570313,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "ANTHEM.NS",
-      "date": "2026-12-15",
-      "close": 1038.9000244140625,
+      "date": "2026-12-16",
+      "close": 1036.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 1.0160242928991114,
+      "gap_pct": 0.3183224639293808,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "RPEL.NS",
-      "date": "2026-12-15",
-      "close": 2128.89990234375,
+      "date": "2026-12-16",
+      "close": 2064.60009765625,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 1.043179554544137,
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -2.6124931409216448,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "BLS.NS",
-      "date": "2026-12-15",
-      "close": 242.5800018310547,
+      "date": "2026-12-16",
+      "close": 244.17999267578125,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
       "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": -0.0415825794243763,
+      "gapped_down_today": true,
+      "gap_pct": -0.5591592677022502,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "SJS.NS",
-      "date": "2026-12-15",
-      "close": 2175.0,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.046847182340991216,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "BORORENEW.NS",
-      "date": "2026-12-15",
-      "close": 395.29998779296875,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": false,
-      "gapped_down_today": true,
-      "gap_pct": -2.706027060270603,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "NEULANDLAB.NS",
-      "date": "2026-12-15",
-      "close": 23225.0,
+      "date": "2026-12-16",
+      "close": 2177.39990234375,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1381,14 +1311,44 @@
       "daily_trend": "bullish",
       "gapped_up_today": true,
       "gapped_down_today": false,
-      "gap_pct": 5.003411416875142,
+      "gap_pct": 4.2938973104618485,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "BORORENEW.NS",
+      "date": "2026-12-16",
+      "close": 386.3500061035156,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": true,
+      "gapped_down_today": false,
+      "gap_pct": 0.6497611705063577,
+      "next_target": null,
+      "intraday_bias": null
+    },
+    {
+      "symbol": "NEULANDLAB.NS",
+      "date": "2026-12-16",
+      "close": 23170.0,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bullish",
+      "gapped_up_today": true,
+      "gapped_down_today": false,
+      "gap_pct": 1.1683254002596277,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "UNIHEALTH-SM.NS",
-      "date": "2026-12-15",
-      "close": 550.5,
+      "date": "2026-12-16",
+      "close": 560.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1402,8 +1362,8 @@
     },
     {
       "symbol": "SANDUMA.NS",
-      "date": "2026-12-15",
-      "close": 158.14999389648438,
+      "date": "2026-12-16",
+      "close": 157.2100067138672,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1411,92 +1371,124 @@
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 0.07615354956874724,
+      "gap_pct": -0.48450497505976914,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "KPL.NS",
-      "date": "2026-12-15",
-      "close": 4089.60009765625,
+      "date": "2026-12-16",
+      "close": 4032.199951171875,
+      "hh_broken_today": false,
+      "ll_broken_today": true,
+      "structure_event": "CHoCH",
+      "structure_event_direction": "bearish",
+      "daily_trend": "bearish",
+      "gapped_up_today": false,
+      "gapped_down_today": true,
+      "gap_pct": -2.0142809371127326,
+      "next_target": {
+        "next_target": 3401.0,
+        "next_target_pct": -15.653984395997767,
+        "note": null
+      },
+      "intraday_bias": {
+        "per_timeframe_trend": {
+          "4h": "bearish",
+          "1h": "bearish"
+        },
+        "bias_timeframes_agree": true
+      }
+    },
+    {
+      "symbol": "KOVAI.NS",
+      "date": "2026-12-16",
+      "close": 7161.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
       "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": -0.41265281192211206,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "KOVAI.NS",
-      "date": "2026-12-15",
-      "close": 7217.0,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bullish",
-      "gapped_up_today": true,
-      "gapped_down_today": false,
-      "gap_pct": 1.2154089129986954,
+      "gapped_down_today": true,
+      "gap_pct": -1.1819681143485432,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "BHARTIHEXA.NS",
-      "date": "2026-12-15",
-      "close": 1495.800048828125,
+      "date": "2026-12-16",
+      "close": 1477.300048828125,
       "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
-      "daily_trend": "bearish",
-      "gapped_up_today": false,
-      "gapped_down_today": false,
-      "gap_pct": 0.25915505022208946,
-      "next_target": null,
-      "intraday_bias": null
-    },
-    {
-      "symbol": "SEAMECLTD.NS",
-      "date": "2026-12-15",
-      "close": 1376.699951171875,
-      "hh_broken_today": false,
-      "ll_broken_today": false,
-      "structure_event": null,
-      "structure_event_direction": null,
+      "ll_broken_today": true,
+      "structure_event": "BOS",
+      "structure_event_direction": "bearish",
       "daily_trend": "bearish",
       "gapped_up_today": false,
       "gapped_down_today": true,
-      "gap_pct": -1.1167014838657543,
+      "gap_pct": -0.7582828408231245,
+      "next_target": {
+        "next_target": 1450.0,
+        "next_target_pct": -1.8479691278546206,
+        "note": null
+      },
+      "intraday_bias": {
+        "per_timeframe_trend": {},
+        "bias_timeframes_agree": false
+      }
+    },
+    {
+      "symbol": "SEAMECLTD.NS",
+      "date": "2026-12-16",
+      "close": 1341.699951171875,
+      "hh_broken_today": false,
+      "ll_broken_today": false,
+      "structure_event": null,
+      "structure_event_direction": null,
+      "daily_trend": "bearish",
+      "gapped_up_today": true,
+      "gapped_down_today": false,
+      "gap_pct": 0.6764866180914163,
       "next_target": null,
       "intraday_bias": null
     },
     {
       "symbol": "AGARWALEYE.NS",
-      "date": "2026-12-15",
-      "close": 581.25,
+      "date": "2026-12-16",
+      "close": 588.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
       "structure_event_direction": null,
       "daily_trend": "bullish",
-      "gapped_up_today": true,
+      "gapped_up_today": false,
       "gapped_down_today": false,
-      "gap_pct": 1.8703445732077724,
+      "gap_pct": 0.0,
       "next_target": null,
       "intraday_bias": null
     }
   ],
-  "flagged_count": 6,
+  "flagged_count": 4,
   "entry_exit_events": [
     {
+      "symbol": "ICICIBANK.NS",
+      "type": "armed",
+      "message": "\ud83d\udd0e ICICIBANK.NS: retracement started \u2014 watching for a reversal back in trend to enter."
+    },
+    {
+      "symbol": "INFY.NS",
+      "type": "armed",
+      "message": "\ud83d\udd0e INFY.NS: retracement started \u2014 watching for a reversal back in trend to enter."
+    },
+    {
       "symbol": "LT.NS",
-      "type": "signal_entry",
-      "message": "\ud83d\udce5 LT.NS: entry signal \u2014 retracement resolved, will enter at TOMORROW's open. Signal price 4223.70, stop 4073.97 (risk/share 149.74). Size = (1.0% of capital) / 149.74."
+      "type": "entered",
+      "message": "\u2705 LT.NS: entered at 4265.90 (today's open). Stop at 4073.97."
+    },
+    {
+      "symbol": "ANANDRATHI.NS",
+      "type": "armed",
+      "message": "\ud83d\udd0e ANANDRATHI.NS: retracement started \u2014 watching for a reversal back in trend to enter."
     }
   ],
   "positions": {
@@ -1531,7 +1523,7 @@
       "remaining_fraction": 1.0
     },
     "ICICIBANK.NS": {
-      "state": "FLAT",
+      "state": "ARMED",
       "entry_price": null,
       "entry_date": null,
       "stop_price": null,
@@ -1541,7 +1533,7 @@
       "remaining_fraction": 1.0
     },
     "INFY.NS": {
-      "state": "FLAT",
+      "state": "ARMED",
       "entry_price": null,
       "entry_date": null,
       "stop_price": null,
@@ -1571,9 +1563,9 @@
       "remaining_fraction": 1.0
     },
     "LT.NS": {
-      "state": "PENDING_ENTRY",
-      "entry_price": null,
-      "entry_date": null,
+      "state": "LONG",
+      "entry_price": 4265.89990234375,
+      "entry_date": "2026-12-16",
       "stop_price": 4073.965004185268,
       "partial_taken": false,
       "partial_exit_price": null,
@@ -1601,7 +1593,7 @@
       "remaining_fraction": 1.0
     },
     "SBIN.NS": {
-      "state": "ARMED",
+      "state": "FLAT",
       "entry_price": null,
       "entry_date": null,
       "stop_price": null,
@@ -2101,7 +2093,7 @@
       "remaining_fraction": 1.0
     },
     "ANANDRATHI.NS": {
-      "state": "FLAT",
+      "state": "ARMED",
       "entry_price": null,
       "entry_date": null,
       "stop_price": null,
@@ -2311,7 +2303,7 @@
       "remaining_fraction": 1.0
     },
     "ALGOQUANT.NS": {
-      "state": "ARMED",
+      "state": "FLAT",
       "entry_price": null,
       "entry_date": null,
       "stop_price": null,
@@ -2466,43 +2458,43 @@
       "t1": {
         "price": 1348.800048828125,
         "label": "previous week's high",
-        "pct": 5.7965348653927995
+        "pct": 7.158187109832248
       },
       "t2": {
         "price": 1401.699951171875,
         "label": "prior swing high",
-        "pct": 9.945872172689697
+        "pct": 11.360928382245827
       }
     },
     "TCS.NS": {
       "t1": {
         "price": 2743.0,
-        "label": "previous week's high",
-        "pct": 2.7725739977519703
+        "label": "prior swing high",
+        "pct": 5.788889016524434
       },
       "t2": {
         "price": 3350.0,
         "label": "prior swing high",
-        "pct": 25.51517422255527
+        "pct": 29.19897127428248
       }
     },
     "HDFCBANK.NS": {
       "t1": {
         "price": 994.0,
         "label": "prior swing high",
-        "pct": 13.089480197409609
+        "pct": 13.873292725272446
       },
       "t2": {
         "price": 1006.4000244140625,
         "label": "prior swing high",
-        "pct": 14.500257174694852
+        "pct": 15.293847664812743
       }
     },
     "ICICIBANK.NS": {
       "t1": {
         "price": 1685.0999755859375,
         "label": "prior swing high",
-        "pct": 0.9949041406015935
+        "pct": 2.587361538516997
       },
       "t2": {
         "price": null,
@@ -2514,60 +2506,60 @@
       "t1": {
         "price": 1261.5,
         "label": "prior swing high",
-        "pct": 6.689781288285701
+        "pct": 11.676702130384186
       },
       "t2": {
         "price": 1278.9000244140625,
         "label": "prior swing high",
-        "pct": 8.161366543257675
+        "pct": 13.217072596932478
       }
     },
     "BHARTIARTL.NS": {
       "t1": {
         "price": 2069.10009765625,
         "label": "previous week's high",
-        "pct": 2.567790986681251
+        "pct": 2.9966684509223462
       },
       "t2": {
         "price": 2172.89990234375,
         "label": "prior swing high",
-        "pct": 7.713272678797334
+        "pct": 8.163665485420136
       }
     },
     "ITC.NS": {
       "t1": {
         "price": 306.6499938964844,
         "label": "previous week's high",
-        "pct": 2.9026825155987757
+        "pct": 2.4215097354032045
       },
       "t2": {
         "price": 313.04998779296875,
         "label": "prior swing high",
-        "pct": 5.050331474150593
+        "pct": 4.559116290831922
       }
     },
     "LT.NS": {
       "t1": {
-        "price": 4232.0,
+        "price": 4440.0,
         "label": "prior swing high",
-        "pct": 0.1965055355186207
+        "pct": 3.0162412993039345
       },
       "t2": {
-        "price": 4259.0,
-        "label": "prior swing high",
-        "pct": 0.8357554526875699
+        "price": null,
+        "label": null,
+        "pct": null
       }
     },
     "KOTAKBANK.NS": {
       "t1": {
         "price": 529.0,
         "label": "previous week's high",
-        "pct": 3.0084728992846754
+        "pct": 1.9071517780149705
       },
       "t2": {
         "price": 537.0499877929688,
         "label": "prior swing high",
-        "pct": 4.5759907620665174
+        "pct": 3.457910431756428
       }
     },
     "AXISBANK.NS": {
@@ -2586,79 +2578,79 @@
       "t1": {
         "price": 1144.5999755859375,
         "label": "previous week's high",
-        "pct": 1.796509314592143
+        "pct": 4.405721481946667
       },
       "t2": {
         "price": 1181.5999755859375,
         "label": "prior swing high",
-        "pct": 5.087153142110834
+        "pct": 7.780709929639484
       }
     },
     "HINDUNILVR.NS": {
       "t1": {
         "price": 2272.0,
         "label": "prior swing high",
-        "pct": 4.311092150667961
+        "pct": 4.100801832760603
       },
       "t2": {
         "price": 2408.0,
         "label": "prior swing high",
-        "pct": 10.55506597658824
+        "pct": 10.332187857961062
       }
     },
     "BAJFINANCE.NS": {
       "t1": {
         "price": 1112.9000244140625,
         "label": "prior swing high",
-        "pct": 1.7369046143112632
+        "pct": 2.6471199533966594
       },
       "t2": {
         "price": 1148.0,
         "label": "prior swing high",
-        "pct": 4.945605117333796
+        "pct": 5.884527919334959
       }
     },
     "ASIANPAINT.NS": {
       "t1": {
-        "price": 2643.60009765625,
-        "label": "previous week's high",
-        "pct": 0.9778494139133009
-      },
-      "t2": {
         "price": 2665.5,
         "label": "prior swing high",
-        "pct": 1.8143621084797612
+        "pct": 1.771597136943015
+      },
+      "t2": {
+        "price": 2678.699951171875,
+        "label": "prior swing high",
+        "pct": 2.275585174043515
       }
     },
     "MARUTI.NS": {
       "t1": {
         "price": 14333.0,
         "label": "prior swing high",
-        "pct": 4.475544864786074
+        "pct": 5.042139978013926
       },
       "t2": {
         "price": 14440.0,
         "label": "prior swing high",
-        "pct": 5.255485093665713
+        "pct": 5.826310003664337
       }
     },
     "HCLTECH.NS": {
       "t1": {
         "price": 1604.800048828125,
-        "label": "previous week's high",
-        "pct": 4.526802435331678
+        "label": "prior swing high",
+        "pct": 8.660032656225658
       },
       "t2": {
         "price": 1780.0999755859375,
         "label": "prior swing high",
-        "pct": 15.944761217500458
+        "pct": 20.529483794420344
       }
     },
     "SUNPHARMA.NS": {
       "t1": {
-        "price": 2046.9000244140625,
-        "label": "prior swing high",
-        "pct": 1.8915824350733246
+        "price": null,
+        "label": null,
+        "pct": null
       },
       "t2": {
         "price": null,
@@ -2669,85 +2661,85 @@
     "TITAN.NS": {
       "t1": {
         "price": 4929.89990234375,
-        "label": "previous week's high",
-        "pct": 3.0131370780913214
+        "label": "prior swing high",
+        "pct": 3.138141029406283
       },
       "t2": {
         "price": 5056.60009765625,
         "label": "prior swing high",
-        "pct": 5.6606116406767715
+        "pct": 5.788828238365928
       }
     },
     "ULTRACEMCO.NS": {
       "t1": {
         "price": 12988.0,
         "label": "prior swing high",
-        "pct": 5.774085837608922
+        "pct": 6.976361090519734
       },
       "t2": {
         "price": 13089.0,
         "label": "prior swing high",
-        "pct": 6.596628389934023
+        "pct": 7.8082530269335315
       }
     },
     "WIPRO.NS": {
       "t1": {
         "price": 205.1699981689453,
-        "label": "previous week's high",
-        "pct": 4.210683198157783
+        "label": "prior swing high",
+        "pct": 7.07687360544853
       },
       "t2": {
         "price": 211.0,
         "label": "prior swing high",
-        "pct": 7.1718786910798915
+        "pct": 10.119513244550827
       }
     },
     "NESTLEIND.NS": {
       "t1": {
         "price": 1337.5,
-        "label": "previous week's high",
-        "pct": 3.4576074786192734
+        "label": "prior swing high",
+        "pct": 3.0590190844670406
       },
       "t2": {
         "price": 1365.0,
         "label": "prior swing high",
-        "pct": 5.584773239861929
+        "pct": 5.1779895703159
       }
     },
     "BAJAJFINSV.NS": {
       "t1": {
         "price": 1990.0,
         "label": "prior swing high",
-        "pct": 5.659975268350204
+        "pct": 5.424879515707559
       },
       "t2": {
         "price": 2118.5,
         "label": "prior swing high",
-        "pct": 12.482742515577838
+        "pct": 12.232465956797235
       }
     },
     "POWERGRID.NS": {
       "t1": {
         "price": 271.0,
         "label": "previous week's high",
-        "pct": 2.4187429133998517
+        "pct": 2.787789218156189
       },
       "t2": {
         "price": 283.0,
         "label": "prior swing high",
-        "pct": 6.953890201078083
+        "pct": 7.339278039624353
       }
     },
     "NTPC.NS": {
       "t1": {
         "price": 328.75,
         "label": "previous week's high",
-        "pct": 2.9112497848150287
+        "pct": 3.380503144654079
       },
       "t2": {
         "price": 335.3500061035156,
         "label": "prior swing high",
-        "pct": 4.977302641697756
+        "pct": 5.455976762111825
       }
     },
     "TECHM.NS": {
@@ -2766,115 +2758,115 @@
       "t1": {
         "price": 269.8999938964844,
         "label": "previous week's high",
-        "pct": 2.7603274960887214
+        "pct": 4.24874478923245
       },
       "t2": {
         "price": 273.79998779296875,
         "label": "prior swing high",
-        "pct": 4.245190997749959
+        "pct": 5.755115584298487
       }
     },
     "TATASTEEL.NS": {
       "t1": {
         "price": 166.3000030517578,
         "label": "previous week's high",
-        "pct": 3.182977564741929
+        "pct": 2.3321695114342234
       },
       "t2": {
         "price": 194.0,
         "label": "prior swing high",
-        "pct": 20.369797235240306
+        "pct": 19.3772731263242
       }
     },
     "INDUSINDBK.NS": {
       "t1": {
-        "price": 1017.9000244140625,
+        "price": 1004.5999755859375,
         "label": "prior swing high",
-        "pct": 4.534020478979461
+        "pct": 4.2224245399947735
       },
       "t2": {
-        "price": 1022.0,
+        "price": 1017.9000244140625,
         "label": "prior swing high",
-        "pct": 4.955070603337619
+        "pct": 5.602240754462651
       }
     },
     "JSWSTEEL.NS": {
       "t1": {
         "price": 1360.5999755859375,
-        "label": "previous week's high",
-        "pct": 3.5070350388693328
+        "label": "prior swing high",
+        "pct": 2.741065122661168
       },
       "t2": {
         "price": 1370.0,
         "label": "prior swing high",
-        "pct": 4.222137694941042
+        "pct": 3.4508758957092045
       }
     },
     "ADANIENT.NS": {
       "t1": {
         "price": 2630.39990234375,
         "label": "previous week's high",
-        "pct": 6.623425307813124
+        "pct": 7.904990566178505
       },
       "t2": {
         "price": 2777.0,
         "label": "prior swing high",
-        "pct": 12.56586947709768
+        "pct": 13.918860221702566
       }
     },
     "ADANIPORTS.NS": {
       "t1": {
         "price": 1940.0,
         "label": "prior swing high",
-        "pct": 5.434782608695654
+        "pct": 6.185002736726886
       },
       "t2": {
         "price": 1952.9000244140625,
         "label": "prior swing high",
-        "pct": 6.135870892068618
+        "pct": 6.891079606681028
       }
     },
     "GRASIM.NS": {
       "t1": {
         "price": 3230.0,
         "label": "previous week's high",
-        "pct": 2.0859671302149163
+        "pct": 2.4096385542168752
       },
       "t2": {
         "price": 3239.0,
         "label": "prior swing high",
-        "pct": 2.370417193426033
+        "pct": 2.694990488268867
       }
     },
     "COALINDIA.NS": {
       "t1": {
         "price": 393.6000061035156,
         "label": "previous week's high",
-        "pct": 1.4040995215073293
+        "pct": 2.0349983418057382
       },
       "t2": {
         "price": 397.29998779296875,
         "label": "prior swing high",
-        "pct": 2.3573345460169204
+        "pct": 2.994164042247238
       }
     },
     "CIPLA.NS": {
       "t1": {
         "price": 1539.699951171875,
         "label": "prior swing high",
-        "pct": 1.3894360545999795
+        "pct": 0.8845498907029903
       },
       "t2": {
         "price": 1673.0,
         "label": "prior swing high",
-        "pct": 10.167261088917678
+        "pct": 9.61866423304536
       }
     },
     "DRREDDY.NS": {
       "t1": {
         "price": 1452.300048828125,
-        "label": "previous week's high",
-        "pct": 5.729475439792164
+        "label": "prior swing high",
+        "pct": 5.829628882423776
       },
       "t2": {
         "price": null,
@@ -2898,31 +2890,31 @@
       "t1": {
         "price": 5019.5,
         "label": "previous week's high",
-        "pct": 2.1261444557477027
+        "pct": 2.8586065573770414
       },
       "t2": {
         "price": 5213.39990234375,
         "label": "prior swing high",
-        "pct": 6.071208592955246
+        "pct": 6.831965211962099
       }
     },
     "HEROMOTOCO.NS": {
       "t1": {
         "price": 5599.0,
         "label": "previous week's high",
-        "pct": 4.742306613039005
+        "pct": 5.80120937263795
       },
       "t2": {
         "price": 5848.0,
         "label": "prior swing high",
-        "pct": 9.4004302684501
+        "pct": 10.506424792139079
       }
     },
     "DIVISLAB.NS": {
       "t1": {
-        "price": 12990.0,
-        "label": "previous week's high",
-        "pct": 1.1839850443994493
+        "price": null,
+        "label": null,
+        "pct": null
       },
       "t2": {
         "price": null,
@@ -2945,176 +2937,176 @@
     "HINDALCO.NS": {
       "t1": {
         "price": 938.7000122070312,
-        "label": "previous week's high",
-        "pct": 1.3933921564219354
+        "label": "prior swing high",
+        "pct": 1.0441347908537457
       },
       "t2": {
         "price": 971.0,
         "label": "prior swing high",
-        "pct": 4.882265370815619
+        "pct": 4.52099031216362
       }
     },
     "SBILIFE.NS": {
       "t1": {
         "price": 1841.9000244140625,
         "label": "previous week's high",
-        "pct": 2.0443226822195237
+        "pct": 2.0556280242804092
       },
       "t2": {
         "price": 1915.5,
         "label": "prior swing high",
-        "pct": 6.121883656509697
+        "pct": 6.1336407456190845
       }
     },
     "HDFCLIFE.NS": {
       "t1": {
         "price": 624.0499877929688,
         "label": "prior swing high",
-        "pct": 1.8690846659077387
+        "pct": 3.0295484920124682
       },
       "t2": {
         "price": 629.2999877929688,
         "label": "prior swing high",
-        "pct": 2.7260876383578214
+        "pct": 3.8963142001507745
       }
     },
     "BAJAJ-AUTO.NS": {
       "t1": {
         "price": 11173.0,
         "label": "prior swing high",
-        "pct": 3.081465079804402
+        "pct": 5.885140257771049
       },
       "t2": {
         "price": 12470.0,
         "label": "prior swing high",
-        "pct": 15.047513608266438
+        "pct": 18.176648976497354
       }
     },
     "SHRIRAMFIN.NS": {
       "t1": {
         "price": 933.9000244140625,
         "label": "previous week's high",
-        "pct": 4.3463714429120115
+        "pct": 4.509853394042462
       },
       "t2": {
         "price": 1024.800048828125,
         "label": "prior swing high",
-        "pct": 14.502798751745804
+        "pct": 14.682193019998579
       }
     },
     "TRENT.NS": {
       "t1": {
         "price": 3373.300048828125,
         "label": "previous week's high",
-        "pct": 6.55106455926906
+        "pct": 7.639048914910607
       },
       "t2": {
         "price": 3465.0,
         "label": "prior swing high",
-        "pct": 9.447553835635269
+        "pct": 10.565114010458032
       }
     },
     "BEL.NS": {
       "t1": {
         "price": 429.8999938964844,
         "label": "prior swing high",
-        "pct": 1.64321586212679
+        "pct": 0.9510362181336385
       },
       "t2": {
         "price": 435.0,
         "label": "prior swing high",
-        "pct": 2.8490335607486372
+        "pct": 2.148642424642877
       }
     },
     "M&M.NS": {
       "t1": {
         "price": 3570.0,
         "label": "prior swing high",
-        "pct": 1.7964071856287456
+        "pct": 1.9417475728155331
       },
       "t2": {
         "price": 3787.0,
         "label": "prior swing high",
-        "pct": 7.984031936127733
+        "pct": 8.138206739006293
       }
     },
     "ONGC.NS": {
       "t1": {
         "price": 226.1999969482422,
         "label": "previous week's high",
-        "pct": 3.4009885848546917
+        "pct": 3.828144824440227
       },
       "t2": {
         "price": 236.77999877929688,
         "label": "prior swing high",
-        "pct": 8.23733988158326
+        "pct": 8.68447540436037
       }
     },
     "TATACONSUM.NS": {
       "t1": {
         "price": 1185.800048828125,
         "label": "prior swing high",
-        "pct": 3.554281207748833
+        "pct": 3.3106811625245314
       },
       "t2": {
         "price": 1282.699951171875,
         "label": "prior swing high",
-        "pct": 12.016415904255773
+        "pct": 11.75290961883817
       }
     },
     "TMCV.NS": {
       "t1": {
         "price": 433.54998779296875,
         "label": "previous week's high",
-        "pct": 5.7052283907604195
+        "pct": 5.9506292423124
       },
       "t2": {
         "price": 464.0,
         "label": "prior swing high",
-        "pct": 13.129344606818783
+        "pct": 13.391980977078566
       }
     },
     "TIPSMUSIC.NS": {
       "t1": {
         "price": 910.7000122070312,
         "label": "prior swing high",
-        "pct": 14.323379377104262
+        "pct": 19.860493134830094
       },
       "t2": {
         "price": 934.75,
         "label": "prior swing high",
-        "pct": 17.3424590318932
+        "pct": 23.025798238720398
       }
     },
     "ICICIAMC.NS": {
       "t1": {
         "price": 3012.199951171875,
         "label": "prior swing high",
-        "pct": 3.44803560203788
+        "pct": 4.863357743146213
       },
       "t2": {
         "price": 3149.5,
         "label": "prior swing high",
-        "pct": 8.163333580117872
+        "pct": 9.643167972149701
       }
     },
     "GILLETTE.NS": {
       "t1": {
         "price": 7680.0,
         "label": "prior swing high",
-        "pct": 2.284078044882465
+        "pct": 2.175214528038305
       },
       "t2": {
         "price": 8100.0,
         "label": "prior swing high",
-        "pct": 7.877738562961967
+        "pct": 7.7629215725404155
       }
     },
     "MCX.NS": {
       "t1": {
         "price": 4178.89990234375,
-        "label": "previous week's high",
-        "pct": 4.154826608857953
+        "label": "prior swing high",
+        "pct": 5.066123722718019
       },
       "t2": {
         "price": null,
@@ -3126,180 +3118,180 @@
       "t1": {
         "price": 357.70001220703125,
         "label": "previous week's high",
-        "pct": 17.297916998995856
+        "pct": 17.355651749564416
       },
       "t2": {
         "price": 358.0,
         "label": "prior swing high",
-        "pct": 17.396289775175667
+        "pct": 17.454072945425004
       }
     },
     "WEBELSOLAR.NS": {
       "t1": {
         "price": 79.80000305175781,
         "label": "prior swing high",
-        "pct": 14.425015050386936
+        "pct": 14.655179312150878
       },
       "t2": {
         "price": 106.4000015258789,
         "label": "prior swing high",
-        "pct": 52.56668308725965
+        "pct": 52.87356876227651
       }
     },
     "HBLENGINE.NS": {
       "t1": {
         "price": 774.5499877929688,
         "label": "previous week's high",
-        "pct": 5.302154938105597
+        "pct": 4.429011061788701
       },
       "t2": {
         "price": 865.0,
         "label": "prior swing high",
-        "pct": 17.599077473367707
+        "pct": 16.623970036898417
       }
     },
     "BSE.NS": {
       "t1": {
         "price": 4175.0,
-        "label": "previous week's high",
-        "pct": 2.5470967486595386
+        "label": "prior swing high",
+        "pct": 2.731299212598426
       },
       "t2": {
         "price": 4219.89990234375,
         "label": "prior swing high",
-        "pct": 3.6499361809110065
+        "pct": 3.8361196442851853
       }
     },
     "ANANDRATHI.NS": {
       "t1": {
         "price": 2475.0,
         "label": "previous week's high",
-        "pct": 1.9945561854422422
+        "pct": 2.923443683436089
       },
       "t2": {
         "price": 2478.39990234375,
         "label": "prior swing high",
-        "pct": 2.1346658947855257
+        "pct": 3.0648294036001777
       }
     },
     "SBIFUNDS.NS": {
       "t1": {
         "price": 538.5,
         "label": "prior swing high",
-        "pct": 1.9307235363837272
+        "pct": 1.1077778228531843
       },
       "t2": {
         "price": 567.9500122070312,
         "label": "prior swing high",
-        "pct": 7.505210170400511
+        "pct": 6.637258400585466
       }
     },
     "CRIZAC.NS": {
       "t1": {
         "price": 166.0,
         "label": "previous week's high",
-        "pct": 12.61872922232139
+        "pct": 15.6955707715696
       },
       "t2": {
         "price": 192.88999938964844,
         "label": "prior swing high",
-        "pct": 30.861606090099734
+        "pct": 34.43685888863306
       }
     },
     "FRONTSP.NS": {
       "t1": {
         "price": 1548.9000244140625,
         "label": "previous week's high",
-        "pct": 8.307114946942828
+        "pct": 7.1013744094631015
       },
       "t2": {
         "price": 1569.199951171875,
         "label": "prior swing high",
-        "pct": 9.726591004866346
+        "pct": 8.50504799839964
       }
     },
     "SIGMA.NS": {
       "t1": {
         "price": 42.22999954223633,
         "label": "previous week's high",
-        "pct": 4.581472078221127
+        "pct": 4.659234545748481
       },
       "t2": {
         "price": 47.5,
         "label": "prior swing high",
-        "pct": 17.6324882207763
+        "pct": 17.719954885412537
       }
     },
     "CPEDU.NS": {
       "t1": {
         "price": 187.89999389648438,
         "label": "previous week's high",
-        "pct": 4.388885498046879
+        "pct": 7.303976495661524
       },
       "t2": {
         "price": 191.0,
         "label": "prior swing high",
-        "pct": 6.111111111111112
+        "pct": 9.074295776519525
       }
     },
     "EMMVEE.NS": {
       "t1": {
         "price": 271.70001220703125,
         "label": "previous week's high",
-        "pct": 10.089144589699028
+        "pct": 10.357439307422034
       },
       "t2": {
         "price": 280.5799865722656,
         "label": "prior swing high",
-        "pct": 13.687189263698517
+        "pct": 13.964252660511223
       }
     },
     "NAM-INDIA.NS": {
       "t1": {
         "price": 1131.4000244140625,
         "label": "prior swing high",
-        "pct": 8.804159347749962
+        "pct": 10.536860720759279
       },
       "t2": {
         "price": 1175.800048828125,
         "label": "prior swing high",
-        "pct": 13.074008408336212
+        "pct": 14.874706936731608
       }
     },
     "HINDCOPPER.NS": {
       "t1": {
         "price": 410.45001220703125,
         "label": "previous week's high",
-        "pct": 5.9636002941851896
+        "pct": 7.8428811415723
       },
       "t2": {
         "price": 466.79998779296875,
         "label": "prior swing high",
-        "pct": 20.51116056216631
+        "pct": 22.648444641907982
       }
     },
     "TRAVELFOOD.NS": {
       "t1": {
         "price": 1148.0,
         "label": "prior swing high",
-        "pct": 3.1446540880503138
+        "pct": 3.3489331595835115
       },
       "t2": {
         "price": 1220.9000244140625,
         "label": "prior swing high",
-        "pct": 9.69452151069743
+        "pct": 9.911772663504204
       }
     },
     "CALSOFT.NS": {
       "t1": {
-        "price": 24.149999618530273,
-        "label": "previous week's high",
-        "pct": 5.828220602508205
-      },
-      "t2": {
         "price": 25.6200008392334,
         "label": "prior swing high",
-        "pct": 12.269943829334263
+        "pct": 14.426089940307406
+      },
+      "t2": {
+        "price": 30.190000534057617,
+        "label": "prior swing high",
+        "pct": 34.836986855905636
       }
     },
     "TEAMTECH-SM.NS": {
@@ -3318,60 +3310,60 @@
       "t1": {
         "price": 312.0,
         "label": "prior swing high",
-        "pct": 4.487606705486469
+        "pct": 4.330383793894854
       },
       "t2": {
         "price": 313.25,
         "label": "prior swing high",
-        "pct": 4.906226924659096
+        "pct": 4.748374113581932
       }
     },
     "MANORAMA.NS": {
       "t1": {
         "price": 1842.699951171875,
         "label": "previous week's high",
-        "pct": 3.14004121529996
+        "pct": 4.526628036342317
       },
       "t2": {
         "price": 1940.800048828125,
         "label": "prior swing high",
-        "pct": 8.630923281615722
+        "pct": 10.091328036210756
       }
     },
     "THYROCARE.NS": {
       "t1": {
         "price": 529.1500244140625,
         "label": "previous week's high",
-        "pct": 4.8236999227266875
+        "pct": 4.348258340593625
       },
       "t2": {
         "price": 558.1500244140625,
         "label": "prior swing high",
-        "pct": 10.568549506973035
+        "pct": 10.067051409209782
       }
     },
     "AJANTPHARM.NS": {
       "t1": {
         "price": 3428.800048828125,
         "label": "prior swing high",
-        "pct": 1.8626882550382806
+        "pct": 4.054385155254003
       },
       "t2": {
         "price": 3477.800048828125,
         "label": "previous month's high",
-        "pct": 3.3183787745839632
+        "pct": 5.54139658782502
       }
     },
     "FOSECOIND.NS": {
       "t1": {
         "price": 6157.0,
         "label": "previous week's high",
-        "pct": 2.1908713692946113
+        "pct": 2.2417801394885473
       },
       "t2": {
         "price": 6578.0,
         "label": "prior swing high",
-        "pct": 9.178423236514522
+        "pct": 9.232813018930596
       }
     },
     "SYSTANGO-SM.NS": {
@@ -3390,31 +3382,31 @@
       "t1": {
         "price": 1792.300048828125,
         "label": "previous week's high",
-        "pct": 5.553595337345407
+        "pct": 6.4184835999450796
       },
       "t2": {
         "price": 1964.699951171875,
         "label": "prior swing high",
-        "pct": 15.706710905292987
+        "pct": 16.654792075301184
       }
     },
     "TAALTECH.NS": {
       "t1": {
         "price": 932.0,
         "label": "previous week's high",
-        "pct": 7.126436781609202
+        "pct": 8.872146871100629
       },
       "t2": {
         "price": 960.0,
         "label": "prior swing high",
-        "pct": 10.344827586206895
+        "pct": 12.142983901562875
       }
     },
     "ACUTAAS.NS": {
       "t1": {
         "price": 4382.2998046875,
-        "label": "previous week's high",
-        "pct": 4.454876929356333
+        "label": "prior swing high",
+        "pct": 4.156959319372544
       },
       "t2": {
         "price": null,
@@ -3426,31 +3418,31 @@
       "t1": {
         "price": 76.0,
         "label": "previous week's high",
-        "pct": 4.827586206896561
+        "pct": 5.336103108383394
       },
       "t2": {
         "price": 87.38999938964844,
         "label": "prior swing high",
-        "pct": 20.537930192618536
+        "pct": 21.122657715125914
       }
     },
     "PIDILITIND.NS": {
       "t1": {
         "price": 1687.699951171875,
         "label": "prior swing high",
-        "pct": 3.425658822837674
+        "pct": 3.153840007085007
       },
       "t2": {
         "price": 1707.5,
         "label": "prior swing high",
-        "pct": 4.639045771952199
+        "pct": 4.364037985422731
       }
     },
     "ANTHEM.NS": {
       "t1": {
         "price": 1109.0,
         "label": "prior swing high",
-        "pct": 6.747518908325545
+        "pct": 7.046332046332049
       },
       "t2": {
         "price": null,
@@ -3472,45 +3464,45 @@
     },
     "BLS.NS": {
       "t1": {
-        "price": 244.6199951171875,
-        "label": "prior swing high",
-        "pct": 0.8409569093636771
-      },
-      "t2": {
         "price": 282.70001220703125,
         "label": "prior swing high",
-        "pct": 16.538877926103
+        "pct": 15.775256239931302
+      },
+      "t2": {
+        "price": 286.95001220703125,
+        "label": "prior swing high",
+        "pct": 17.515775581187533
       }
     },
     "SJS.NS": {
       "t1": {
         "price": 2270.300048828125,
         "label": "prior swing high",
-        "pct": 4.381611440373567
+        "pct": 4.266563362310127
       },
       "t2": {
         "price": 2377.10009765625,
         "label": "prior swing high",
-        "pct": 9.291958512931032
+        "pct": 9.171498313081727
       }
     },
     "BORORENEW.NS": {
       "t1": {
         "price": 417.20001220703125,
         "label": "previous week's high",
-        "pct": 5.540102476687214
+        "pct": 7.984989159091649
       },
       "t2": {
         "price": 421.3999938964844,
         "label": "prior swing high",
-        "pct": 6.602582066656937
+        "pct": 9.07208159421582
       }
     },
     "NEULANDLAB.NS": {
       "t1": {
         "price": 24225.0,
         "label": "prior swing high",
-        "pct": 4.305705059203446
+        "pct": 4.553301683211042
       },
       "t2": {
         "price": null,
@@ -3534,19 +3526,19 @@
       "t1": {
         "price": 164.0,
         "label": "previous week's high",
-        "pct": 3.69902391987742
+        "pct": 4.319059217706833
       },
       "t2": {
         "price": 187.61000061035156,
         "label": "prior swing high",
-        "pct": 18.62788988354307
+        "pct": 19.33718758234926
       }
     },
     "KPL.NS": {
       "t1": {
         "price": 4392.7001953125,
         "label": "previous week's high",
-        "pct": 7.411484996539319
+        "pct": 8.940534906654452
       },
       "t2": {
         "price": null,
@@ -3558,7 +3550,7 @@
       "t1": {
         "price": 7459.0,
         "label": "previous week's high",
-        "pct": 3.353193847859215
+        "pct": 4.16142996788158
       },
       "t2": {
         "price": null,
@@ -3570,31 +3562,31 @@
       "t1": {
         "price": 1563.0,
         "label": "previous week's high",
-        "pct": 4.492575810819255
+        "pct": 5.801120174595331
       },
       "t2": {
         "price": 1725.4000244140625,
         "label": "prior swing high",
-        "pct": 15.349643541315316
+        "pct": 16.794149284889272
       }
     },
     "SEAMECLTD.NS": {
       "t1": {
         "price": 1441.9000244140625,
         "label": "previous week's high",
-        "pct": 4.735968297717141
+        "pct": 7.46814316827471
       },
       "t2": {
         "price": 1640.0,
         "label": "prior swing high",
-        "pct": 19.12544912956513
+        "pct": 22.232992448690347
       }
     },
     "AGARWALEYE.NS": {
       "t1": {
         "price": 618.2999877929688,
         "label": "prior swing high",
-        "pct": 6.374191448252686
+        "pct": 5.1530591484640675
       },
       "t2": {
         "price": null,

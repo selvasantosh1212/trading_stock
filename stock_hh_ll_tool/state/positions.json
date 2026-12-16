@@ -30,7 +30,7 @@
     "remaining_fraction": 1.0
   },
   "ICICIBANK.NS": {
-    "state": "FLAT",
+    "state": "ARMED",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
@@ -40,7 +40,7 @@
     "remaining_fraction": 1.0
   },
   "INFY.NS": {
-    "state": "FLAT",
+    "state": "ARMED",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
@@ -70,9 +70,9 @@
     "remaining_fraction": 1.0
   },
   "LT.NS": {
-    "state": "PENDING_ENTRY",
-    "entry_price": null,
-    "entry_date": null,
+    "state": "LONG",
+    "entry_price": 4265.89990234375,
+    "entry_date": "2026-12-16",
     "stop_price": 4073.965004185268,
     "partial_taken": false,
     "partial_exit_price": null,
@@ -100,7 +100,7 @@
     "remaining_fraction": 1.0
   },
   "SBIN.NS": {
-    "state": "ARMED",
+    "state": "FLAT",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
@@ -600,7 +600,7 @@
     "remaining_fraction": 1.0
   },
   "ANANDRATHI.NS": {
-    "state": "FLAT",
+    "state": "ARMED",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
@@ -810,7 +810,7 @@
     "remaining_fraction": 1.0
   },
   "ALGOQUANT.NS": {
-    "state": "ARMED",
+    "state": "FLAT",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
