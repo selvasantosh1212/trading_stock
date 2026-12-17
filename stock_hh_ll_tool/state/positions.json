@@ -190,10 +190,10 @@
     "remaining_fraction": 1.0
   },
   "WIPRO.NS": {
-    "state": "LONG",
-    "entry_price": 199.6999969482422,
-    "entry_date": "2026-12-08",
-    "stop_price": 189.35056544712612,
+    "state": "FLAT",
+    "entry_price": null,
+    "entry_date": null,
+    "stop_price": null,
     "partial_taken": false,
     "partial_exit_price": null,
     "partial_exit_date": null,
@@ -590,7 +590,7 @@
     "remaining_fraction": 1.0
   },
   "BSE.NS": {
-    "state": "FLAT",
+    "state": "ARMED",
     "entry_price": null,
     "entry_date": null,
     "stop_price": null,
