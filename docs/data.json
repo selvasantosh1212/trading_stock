@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:11:30Z",
+  "generated_at": "2026-12-21T19:47:14Z",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
@@ -1087,8 +1087,8 @@
     },
     {
       "symbol": "TEAMTECH-SM.NS",
-      "date": "2026-12-18",
-      "close": 185.75,
+      "date": "2026-12-21",
+      "close": 187.6999969482422,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1177,8 +1177,8 @@
     },
     {
       "symbol": "SYSTANGO-SM.NS",
-      "date": "2026-12-18",
-      "close": 167.5500030517578,
+      "date": "2026-12-21",
+      "close": 165.85000610351562,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1357,8 +1357,8 @@
     },
     {
       "symbol": "UNIHEALTH-SM.NS",
-      "date": "2026-12-18",
-      "close": 543.0999755859375,
+      "date": "2026-12-21",
+      "close": 558.25,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1464,14 +1464,9 @@
   "flagged_count": 3,
   "entry_exit_events": [
     {
-      "symbol": "AXISBANK.NS",
-      "type": "armed",
-      "message": "\ud83d\udd0e AXISBANK.NS: retracement started \u2014 watching for a reversal back in trend to enter."
-    },
-    {
       "symbol": "BSE.NS",
-      "type": "signal_entry",
-      "message": "\ud83d\udce5 BSE.NS: entry signal \u2014 retracement resolved, will enter at TOMORROW's open. Signal price 4317.10, stop 3952.52 (risk/share 364.58). Size = (1.0% of capital) / 364.58."
+      "type": "entered",
+      "message": "\u2705 BSE.NS: entered at 4174.90 (today's open). Stop at 3952.52."
     }
   ],
   "positions": {
@@ -2066,9 +2061,9 @@
       "remaining_fraction": 1.0
     },
     "BSE.NS": {
-      "state": "PENDING_ENTRY",
-      "entry_price": null,
-      "entry_date": null,
+      "state": "LONG",
+      "entry_price": 4174.89990234375,
+      "entry_date": "2026-12-18",
       "stop_price": 3952.523477608817,
       "partial_taken": false,
       "partial_exit_price": null,

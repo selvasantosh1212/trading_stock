@@ -590,9 +590,9 @@
     "remaining_fraction": 1.0
   },
   "BSE.NS": {
-    "state": "PENDING_ENTRY",
-    "entry_price": null,
-    "entry_date": null,
+    "state": "LONG",
+    "entry_price": 4174.89990234375,
+    "entry_date": "2026-12-18",
     "stop_price": 3952.523477608817,
     "partial_taken": false,
     "partial_exit_price": null,
