@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:11:52Z",
+  "generated_at": "2026-12-25T17:12:36Z",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
@@ -1472,18 +1472,7 @@
     }
   ],
   "flagged_count": 4,
-  "entry_exit_events": [
-    {
-      "symbol": "HCLTECH.NS",
-      "type": "armed",
-      "message": "\ud83d\udd0e HCLTECH.NS: retracement started \u2014 watching for a reversal back in trend to enter."
-    },
-    {
-      "symbol": "BEL.NS",
-      "type": "armed",
-      "message": "\ud83d\udd0e BEL.NS: retracement started \u2014 watching for a reversal back in trend to enter."
-    }
-  ],
+  "entry_exit_events": [],
   "positions": {
     "RELIANCE.NS": {
       "state": "ARMED",
