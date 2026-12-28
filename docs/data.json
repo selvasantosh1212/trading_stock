@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:12:36Z",
+  "generated_at": "2026-12-28T20:45:18Z",
   "stocks": [
     {
       "symbol": "RELIANCE.NS",
@@ -36,9 +36,9 @@
       "intraday_bias": {
         "per_timeframe_trend": {
           "4h": "bearish",
-          "1h": "bearish"
+          "1h": "bullish"
         },
-        "bias_timeframes_agree": true
+        "bias_timeframes_agree": false
       }
     },
     {
@@ -1097,8 +1097,8 @@
     },
     {
       "symbol": "TEAMTECH-SM.NS",
-      "date": "2026-12-24",
-      "close": 188.85000610351562,
+      "date": "2026-12-28",
+      "close": 187.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1187,8 +1187,8 @@
     },
     {
       "symbol": "SYSTANGO-SM.NS",
-      "date": "2026-12-24",
-      "close": 162.25,
+      "date": "2026-12-28",
+      "close": 163.0,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
@@ -1367,8 +1367,8 @@
     },
     {
       "symbol": "UNIHEALTH-SM.NS",
-      "date": "2026-12-24",
-      "close": 550.0,
+      "date": "2026-12-28",
+      "close": 561.4500122070312,
       "hh_broken_today": false,
       "ll_broken_today": false,
       "structure_event": null,
